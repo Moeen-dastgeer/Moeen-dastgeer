@@ -134,11 +134,9 @@ Add the supplied snake.yml file to .github/workflows/snake.yml in this repo.
 Run it once from the Actions tab (it then updates automatically every 12 hours).
 Then delete ONLY the two lines marked "SNAKE-START" and "SNAKE-END" below.
 -->
-<!-- SNAKE-START: delete this line to show the snake
 <div align="center">
   <img src="https://raw.githubusercontent.com/moeen-dastgeer/moeen-dastgeer/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" width="100%" />
 </div>
-SNAKE-END: delete this line to show the snake -->
 
 🤝 Let's Work Together
 Whether you're a startup looking for an MVP or an enterprise needing complex refactoring, Spider Software Solutions has the expertise to deliver.
