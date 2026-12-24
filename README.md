@@ -12,7 +12,7 @@
 
 <!-- Typing animation -->
 <a href="https://github.com/moeen-dastgeer">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=45&lines=Building+ERP+%26+Management+Systems;Crafting+Laravel+%26+React+Applications;Founder+%40+Spider+Software+Solutions;Teaching+Modern+Web+Development" alt="Building ERP and Management Systems · Crafting Laravel and React Applications · Founder at Spider Software Solutions · Teaching Modern Web Development" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=45&lines=Building+ERP+%26+Management+Systems;Crafting+Laravel+%26+React+Applications;Founder+%40+Spider+AI+Codex;Teaching+Modern+Web+Development" alt="Building ERP and Management Systems · Crafting Laravel and React Applications · Founder at Spider AI Codex · Teaching Modern Web Development" />
 </a>
 
 <br/>
@@ -31,12 +31,12 @@
 
 I don't just write code — **I architect solutions.** With **6+ years of experience**, I build high-performance, scalable web applications that solve real business problems, from complex ERP and management systems to e-commerce platforms.
 
-As the founder of **Spider Software Solutions**, I lead a team dedicated to digital excellence: clean architecture, security-first development, and delivery on time. I also teach modern web development, because great engineering grows faster when knowledge is shared.
+As the founder of **Spider AI Codex**, I lead a team dedicated to digital excellence: clean architecture, security-first development, and delivery on time. I also teach modern web development, because great engineering grows faster when knowledge is shared.
 
 ```typescript
 const moeen = {
   role:       "Full-Stack Software Engineer",
-  founder:    "Spider Software Solutions",
+  founder:    "Spider AI Codex",
   experience: "6+ years",
   stack:      ["PHP", "Laravel", "React", "JavaScript", "MySQL"],
   focus:      ["ERP Systems", "Management Software", "E-commerce", "APIs"],
@@ -169,7 +169,7 @@ const moeen = {
 
 ## 🤝 Let's Work Together
 
-Whether you're a startup looking for an MVP or an enterprise needing complex refactoring, **Spider Software Solutions** has the expertise to deliver.
+Whether you're a startup looking for an MVP or an enterprise needing complex refactoring, **Spider AI Codex** has the expertise to deliver.
 
 - 🏆 **Our commitment:** Architectural integrity · Security first · Timely delivery
 - 💼 **Open for:** Agency partnerships and high-stakes freelance contracts
